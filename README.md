@@ -17,5 +17,5 @@ pip install -r requirements.txt
 2. Copy `.env.example` to `.env` and add your `VIRUSTOTAL_API_KEY`
 3. Run the application:
 python mainpro.py
-Disclaimer
+## Disclaimer
 Use this tool only on authorized targets and in compliance with applicable laws and policies

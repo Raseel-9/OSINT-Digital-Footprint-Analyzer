@@ -11,10 +11,10 @@ An open-source asset mapping and passive reconnaissance tool built with Python (
 - **URL Reputation (VirusTotal):** Optional reputation lookup integrated with VirusTotal
 
 ## Interface & Reporting
--**Theme Switcher:** Supports both `Dark` and `Light` modes
--**Assessment Overview:** Displays security grade/score, IP address, open ports, issue counts, and SSL expiration status
--**Findings & Technical Details:** Highlights severity-tagged findings with remediation recommendations and technical details
--**Export & History:** Exports reports in `HTML` or `JSON` formats and tracks recent scans
+- **Theme Switcher:** Supports both `Dark` and `Light` modes
+- **Assessment Overview:** Displays security grade/score, IP address, open ports, issue counts, and SSL expiration status
+- **Findings & Technical Details:** Highlights severity-tagged findings with remediation recommendations and technical details
+- **Export & History:** Exports reports in `HTML` or `JSON` formats and tracks recent scans
 
 ## Setup & Usage
 1. Clone the repository and install dependencies:

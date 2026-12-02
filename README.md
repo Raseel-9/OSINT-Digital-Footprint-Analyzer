@@ -1,5 +1,5 @@
 # OSINT-Digital-Footprint-Analyzer
-A clean, light-themed open-source asset mapping and passive reconnaissance tool built with Python and `customtkinter`. It helps security analysts collect domain registration details, check exposed organizational emails, and scan common network ports from a single dashboard
+A clean light-themed open-source asset mapping and passive reconnaissance tool built with Python and `customtkinter`. It helps security analysts collect domain registration details, check exposed organizational emails, and scan common network ports from a single dashboard
 
 ## Key Capabilities
 - **Domain Registration Metrics:** Extracts registrar details, creation dates, and expiration timelines

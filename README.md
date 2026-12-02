@@ -6,9 +6,9 @@ An open-source asset mapping and passive reconnaissance tool built with Python (
 - **DNS & Email Security:** Inspects DNS and email security posture
 - **Port Scan:** Detects open ports and exposed services on target hosts
 - **SSL/TLS Certificate:** Checks certificate validity and expiration timelines
--**Web Security Headers:**  Audits HTTP security headers and transport protection
--**Subdomain Discovery:** Discovers related subdomains for broader asset visibility
--**URL Reputation (VirusTotal):** Optional reputation lookup integrated with VirusTotal
+- **Web Security Headers:**  Audits HTTP security headers and transport protection
+- **Subdomain Discovery:** Discovers related subdomains for broader asset visibility
+- **URL Reputation (VirusTotal):** Optional reputation lookup integrated with VirusTotal
 
 ## Interface & Reporting
 -**Theme Switcher:** Supports both `Dark` and `Light` modes

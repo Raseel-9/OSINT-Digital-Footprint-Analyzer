@@ -12,8 +12,7 @@ A clean, light-themed open-source asset mapping and passive reconnaissance tool 
 - **Safe Error Handling:** Handles empty inputs and missing domain signatures cleanly
 ## Setup & Usage
 1. Clone the repository and install dependencies:
-'''bash
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 2. Copy `.env.example` to `.env` and add your `VIRUSTOTAL_API_KEY`
 3. Run the application:
 python mainpro.py

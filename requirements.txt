@@ -1,0 +1,4 @@
+customtkinter>=5.2
+python-whois>=0.9
+dnspython>=2.4
+certifi
